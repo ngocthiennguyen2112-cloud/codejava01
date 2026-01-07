@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class btvn {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String hoVaTen = sc.nextLine();
+        int studentID = sc.nextInt();
+        sc.nextLine();
+        String hometown = sc.nextLine();
+        float gpa = sc.nextFloat();
+        sc.nextLine();
+        String major = sc.nextLine();
+        boolean scholarship = sc.nextBoolean();
+
+        System.out.println(hoVaTen);
+        System.out.println(studentID);
+        System.out.println(hometown);
+        System.out.println(gpa);
+        System.out.println(major);
+        System.out.println(scholarship);
+
+        sc.close();
+    }
+}
